@@ -43,7 +43,7 @@
     "test-vitest": "vitest --no-watch",
     "doc-karma": "jsdoc src karma -c resources/doc/jsdoc.conf.json",
     "doc-vitest": "jsdoc src vitest -c resources/doc/jsdoc.conf.json",
-    "doc-check": "linkinator build/doc --recurse"
+    "doc-check": "linkinator build/doc --config resources/doc/linkinator.config.json"
   },
   "packageManager": "yarn@4.18.0"
 }

@@ -1,0 +1,6 @@
+{
+  "recurse": true,
+  "checkFragments": true,
+  "skipFragment": ["^L[0-9]+$"],
+  "verbosity": "error"
+}
