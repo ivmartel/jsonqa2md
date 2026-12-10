@@ -6,6 +6,8 @@ export default defineConfig({
       './vitest/**/*.test.js'
     ],
     reporters: ['tree', 'json'],
-    outputFile: './build/test-results.json'
+    outputFile: './build/test-results.json',
+    // test line numbers in the json results, for the source links
+    includeTaskLocation: true
   }
 });
