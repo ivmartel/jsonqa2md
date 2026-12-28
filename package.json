@@ -18,7 +18,7 @@
     "babel-plugin-istanbul": "^8.0.0",
     "clean-jsdoc-theme": "^5.5.0",
     "eslint": "^10.17.0",
-    "globals": "^17.15.0",
+    "globals": "^17.15.1",
     "jsdoc": "^4.0.5",
     "jsdom": "^31.3.0",
     "karma": "^6.4.4",
