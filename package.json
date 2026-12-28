@@ -16,7 +16,7 @@
     "@stylistic/eslint-plugin": "^6.1.0",
     "babel-loader": "^10.1.1",
     "babel-plugin-istanbul": "^8.0.0",
-    "clean-jsdoc-theme": "^5.5.0",
+    "clean-jsdoc-theme": "^5.5.1",
     "eslint": "^10.17.0",
     "globals": "^17.15.0",
     "jsdoc": "^4.0.5",
